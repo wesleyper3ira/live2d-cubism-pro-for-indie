@@ -75,3 +75,4 @@ Export for preview and internal testing works without a license file. Shipping a
 Live2D and Cubism are trademarks of Live2D Inc. This page describes the Windows desktop release of Live2D Cubism Pro For Indie and is published independently of Live2D Inc. Feature availability and file format behavior follow the official release notes for each version listed above.
 
 <!-- m:06a8464183 -->
+
